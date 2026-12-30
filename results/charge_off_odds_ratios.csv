@@ -1,0 +1,31 @@
+,odds_ratio,ci_low,ci_high,p_value
+loan_amount,1.0,1.0,1.0,0.0065
+term_months,1.0258,1.0223,1.0294,0.0
+dti_pct,1.0068,1.0012,1.0124,0.0168
+log_income,0.5705,0.5264,0.6183,0.0
+total_acc,1.0038,1.0003,1.0074,0.0348
+emp_length_yrs,1.0196,1.0094,1.0298,0.0002
+grade_B,1.9439,1.7273,2.1877,0.0
+grade_C,2.7913,2.4719,3.1519,0.0
+grade_D,3.4588,3.0391,3.9364,0.0
+grade_E,3.8935,3.3484,4.5272,0.0
+grade_F,5.1797,4.2623,6.2946,0.0
+grade_G,4.8697,3.6046,6.5789,0.0
+purpose_car,0.7937,0.6469,0.9737,0.0268
+purpose_credit card,0.7528,0.6701,0.8456,0.0
+purpose_educational,1.1845,0.8266,1.6974,0.3564
+purpose_home improvement,0.9658,0.8341,1.1182,0.6416
+purpose_house,1.1897,0.8477,1.6697,0.3152
+purpose_major purchase,0.7957,0.668,0.9477,0.0104
+purpose_medical,1.0811,0.8341,1.4012,0.5557
+purpose_moving,1.3783,1.0558,1.7993,0.0183
+purpose_other,1.2583,1.1209,1.4124,0.0001
+purpose_renewable energy,1.5778,0.8372,2.9736,0.1584
+purpose_small business,2.1888,1.9112,2.5068,0.0
+purpose_vacation,1.3616,0.9573,1.9368,0.086
+purpose_wedding,0.7255,0.5624,0.9357,0.0135
+home_ownership_Mortgage,0.9786,0.9033,1.0601,0.5962
+home_ownership_Other,1.7352,0.9831,3.0625,0.0573
+home_ownership_Own,0.9729,0.852,1.111,0.6854
+verification_status_Source Verified,1.0212,0.936,1.1142,0.6368
+verification_status_Verified,1.0112,0.9255,1.1049,0.8053

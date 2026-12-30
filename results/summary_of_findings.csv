@@ -1,0 +1,10 @@
+Question,Finding,Method
+What drives charge-off?,Lower grades are far riskier: Grade F has 5.2x the odds of Grade A,Logistic regression (odds ratio)
+Does term matter after controlling for grade?,Yes: 60-month loans have 1.84x the odds of 36-month loans,Logistic regression
+Does purpose matter?,Small business loans have 2.2x the odds vs debt consolidation,Logistic regression
+Does income protect?,Doubling income lowers the odds of charge-off by 32%,Logistic regression
+Is verification riskier?,"No effect after controls (odds ratio 1.01, p = 0.81)",Logistic regression
+How well can we score risk?,AUC 0.70; riskiest decile defaults 14x as often as the safest (32.8% vs 2.3%),"Test set, risk deciles"
+What predicts a 60-month term?,"Larger loans (+$10k = 3.5x odds), lower income, car loans; AUC 0.75",Logistic regression
+What drives the interest rate?,Grade: Grade G is 13.6 points above Grade A; model R2 = 0.92,Linear regression
+What drives the loan amount?,Income: doubling income = +$3.8k; model R2 = 0.26,Linear regression
